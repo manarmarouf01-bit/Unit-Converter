@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kilometer ↔ Mile Converter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Unit Converter</h1>
+
+      <form id="converter" onsubmit="return false;">
+        <label for="value">Value</label>
+        <input id="value" type="number" step="any" placeholder="Enter a number" />
+
+        <label for="direction">Convert</label>
+        <select id="direction">
+          <option value="km_to_mi">Kilometers → Miles</option>
+          <option value="mi_to_km">Miles → Kilometers</option>
+        </select>
+
+        <button id="convert" type="button">Convert</button>
+      </form>
+
+      <div id="output" aria-live="polite" class="output"></div>
+      <p class="note">Conversion factors: 1 km = 0.621371 mi, 1 mi = 1.609344 km</p>
+    </div>
+
+    <script src="converter.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
